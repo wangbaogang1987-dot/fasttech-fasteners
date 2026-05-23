@@ -1,0 +1,19 @@
+{
+  "name": "fasttech-fasteners",
+  "version": "1.0.0",
+  "description": "Professional fastener products showcase website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "mkdir -p dist && cp index.html dist/ && cp styles.css dist/ && cp script.js dist/ && cp -r images dist/",
+    "deploy": "npm run build"
+  },
+  "keywords": [
+    "fasteners",
+    "industrial",
+    "manufacturing",
+    "products"
+  ],
+  "author": "FastTech",
+  "license": "MIT"
+}
